@@ -1,0 +1,8 @@
+{
+  "name": "Violão Master",
+  "description": "Plataforma completa de aprendizado de violão para iniciantes e avançados com biblioteca de acordes, escalas, cifras de músicas, afinador online por microfone e painel de progresso.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

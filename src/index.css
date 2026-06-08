@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom scrollbar to match dark orange theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E1E1E;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF7A00;
+}
+
+/* Keyframes for smooth animations */
+@keyframes pulse-slow {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.8; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s infinite ease-in-out;
+}
+
+.animate-float {
+  animation: float 4s infinite ease-in-out;
+}
+
+/* Elegant Dark helper classes */
+.glass-card {
+  background: #1E1E1E;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.active-nav {
+  border-left: 4px solid #FF7A00;
+  background: linear-gradient(90deg, rgba(255, 122, 0, 0.1) 0%, transparent 100%);
+}
+
+.tuner-needle {
+  transform-origin: bottom center;
+  transition: transform 0.5s ease;
+}
+
+.chord-dot {
+  width: 12px;
+  height: 12px;
+  background-color: #FF7A00;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.fret-line {
+  height: 1px;
+  background-color: #444;
+  width: 100%;
+}
+
+.string-line {
+  width: 1px;
+  background-color: #666;
+  height: 100%;
+}
+
+/* Base custom styles */
+body {
+  background-color: #111111;
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+}
+
+
